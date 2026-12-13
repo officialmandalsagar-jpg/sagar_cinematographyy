@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="SAGAR CINEMATOGRAPHYY — cinematic films, wedding stories, car delivery shoots, events and business promotions in Kadodara and Palsana, Gujarat.">
+  <title>SAGAR CINEMATOGRAPHYY | Cinematic Films & Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090909;--panel:#121212;--gold:#d6b36a;--cream:#f4efe5;--muted:#a8a39a;--line:#ffffff18}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 42px));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    header{position:sticky;top:0;z-index:20;background:#090909eF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-size:13px;letter-spacing:.19em;font-weight:700}.brand span{display:block;color:var(--gold);font-size:9px;letter-spacing:.34em;margin-top:5px}
+    .links{display:flex;align-items:center;gap:28px;color:#d4d0c8;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+    .links a:hover{color:var(--gold)}.navright{display:flex;align-items:center;gap:12px}
+    .lang{background:transparent;border:1px solid #ffffff35;color:var(--cream);padding:9px 12px;border-radius:30px;font-size:11px;cursor:pointer}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;background:var(--gold);color:#15110a;border:1px solid var(--gold);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:.25s}
+    .btn:hover{background:transparent;color:var(--gold)}.btn.outline{background:transparent;color:var(--cream);border-color:#ffffff55}.btn.outline:hover{border-color:var(--gold);color:var(--gold)}
+    .hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#080808 2%,#080808d9 43%,#08080850 100%),url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=85") center/cover}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:180px;background:linear-gradient(transparent,var(--bg))}
+    .hero-content{position:relative;z-index:1;padding:100px 0;max-width:690px}
+    .eyebrow{color:var(--gold);font-size:10px;letter-spacing:.32em;text-transform:uppercase;font-weight:700;display:flex;align-items:center;gap:12px}
+    .eyebrow:before{content:"";width:38px;height:1px;background:var(--gold)}
+    h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:600}h1{font-size:clamp(54px,8vw,100px);line-height:.92;letter-spacing:-.035em;margin:26px 0}
+    h1 em{font-style:normal;color:var(--gold)}.hero p{max-width:490px;color:#d0cbc2;line-height:1.85;font-size:14px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.hero-note{margin-top:58px;color:#b9b2a6;font-size:10px;letter-spacing:.22em;text-transform:uppercase}
+    .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:25px 0}
+    .stat{text-align:center;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;color:var(--gold);font:600 30px "Cormorant Garamond"}.stat span{font-size:9px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+    section{padding:105px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}
+    .kicker{font-size:10px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase}.section-head h2{font-size:clamp(38px,5vw,60px);line-height:1;margin:14px 0 0}
+    .section-head p{max-width:370px;color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .service{min-height:250px;padding:28px;background:linear-gradient(145deg,#171717,#0d0d0d);border:1px solid var(--line);position:relative;overflow:hidden;transition:.3s}
+    .service:hover{border-color:#d6b36a88;transform:translateY(-4px)}.service .num{font-size:10px;color:var(--gold);letter-spacing:.18em}
+    .service h3{font-size:30px;margin:34px 0 10px}.service p{font-size:12px;line-height:1.8;color:var(--muted);max-width:270px}.service:after{content:"✳";position:absolute;right:22px;bottom:7px;font-size:58px;color:#d6b36a12}
+    .portfolio{background:#0e0e0e}.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:240px 240px;gap:12px}
+    .shot{position:relative;overflow:hidden;background:#1b1b1b}.shot:first-child{grid-row:span 2}
+    .shot img{width:100%;height:100%;object-fit:cover;filter:brightness(.76);transition:transform .7s,filter .5s}.shot:hover img{transform:scale(1.06);filter:brightness(.95)}
+    .shot-label{position:absolute;bottom:0;left:0;right:0;padding:35px 20px 18px;background:linear-gradient(transparent,#000b);font:600 24px "Cormorant Garamond"}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-image{height:480px;position:relative}.about-image img{width:100%;height:100%;object-fit:cover;filter:brightness(.78)}.about-image:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}
+    .about-copy h2{font-size:56px;line-height:1;margin:18px 0}.about-copy p{color:var(--muted);font-size:13px;line-height:1.95}.signature{font:italic 27px "Cormorant Garamond";color:var(--gold);margin-top:26px}
+    .booking{background:linear-gradient(100deg,#111,#17130d);border-top:1px solid #d6b36a33;border-bottom:1px solid #d6b36a33}
+    .booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.booking h2{font-size:56px;line-height:.98;margin:16px 0}.booking-copy p{color:var(--muted);font-size:13px;line-height:1.9}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:13px}input,select,textarea{width:100%;padding:15px 14px;background:#090909;border:1px solid #ffffff28;color:var(--cream);outline:none;font:12px "DM Sans"}input:focus,select:focus,textarea:focus{border-color:var(--gold)}textarea{grid-column:1/-1;min-height:95px;resize:vertical}form button{grid-column:1/-1;cursor:pointer}
+    .contactline{display:flex;gap:24px;flex-wrap:wrap;margin-top:25px;color:#c4bcae;font-size:12px}.contactline a{color:var(--gold)}
+    footer{padding:35px 0;color:var(--muted);font-size:10px;letter-spacing:.08em}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.gold{color:var(--gold)}
+    .wa{position:fixed;right:22px;bottom:22px;z-index:30;background:#1dba66;color:white;border-radius:50px;padding:14px 18px;font-size:11px;font-weight:700;box-shadow:0 8px 30px #0008}
+    @media(max-width:800px){.links{display:none}.hero{min-height:620px;background-position:60% center}.hero-content{padding:85px 0}.section-head{display:block}.section-head p{margin-top:18px}.services{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px 180px}.shot:first-child{grid-row:span 2}.about-grid,.booking-grid{grid-template-columns:1fr;gap:45px}.about-image{height:360px;max-width:90%}.booking h2,.about-copy h2{font-size:48px}}
+    @media(max-width:520px){.wrap{width:calc(100% - 30px)}.nav{height:68px}.brand{font-size:11px}.navright .btn{display:none}.hero{min-height:600px}.hero p{font-size:13px}.stats{padding:20px 0}.stat strong{font-size:25px}.stat span{font-size:8px}.services{grid-template-columns:1fr}.service{min-height:205px}.service h3{margin-top:22px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:190px 150px 150px;gap:8px}.shot-label{font-size:19px;padding:28px 12px 12px}.about-image{height:300px}.about-grid{gap:35px}section{padding:75px 0}form{grid-template-columns:1fr}textarea,form button{grid-column:auto}.wa{right:12px;bottom:12px}}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">SAGAR CINEMATOGRAPHYY<span>FILMS · STORIES · EMOTIONS</span></a>
+  <nav class="links"><a href="#home" data-en="Home" data-hi="होम">Home</a><a href="#services" data-en="Services" data-hi="सर्विसेज">Services</a><a href="#portfolio" data-en="Portfolio" data-hi="पोर्टफोलियो">Portfolio</a><a href="#about" data-en="About" data-hi="हमारे बारे में">About</a><a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></nav>
+  <div class="navright"><button class="lang" id="langBtn" type="button">हिन्दी</button><a class="btn" href="#contact" data-en="Book a shoot" data-hi="बुकिंग करें">Book a shoot</a></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-content">
+  <div class="eyebrow" data-en="Kadodara · Palsana · Gujarat" data-hi="कडोदरा · पलसाना · गुजरात">Kadodara · Palsana · Gujarat</div>
+  <h1 data-en="WE FRAME<br><em>YOUR</em> STORY." data-hi="हम कैद करते हैं<br><em>आपकी</em> कहानी।">WE FRAME<br><em>YOUR</em> STORY.</h1>
+  <p data-en="Cinematic films and photography made to bring your most meaningful moments back to life — beautifully, honestly, forever." data-hi="आपके सबसे खास पलों को खूबसूरती से हमेशा के लिए संजोने वाली सिनेमैटिक फिल्में और फोटोग्राफी।">Cinematic films and photography made to bring your most meaningful moments back to life — beautifully, honestly, forever.</p>
+  <div class="actions"><a class="btn" href="#contact" data-en="Book your moment ↗" data-hi="अपना पल बुक करें ↗">Book your moment ↗</a><a class="btn outline" href="#portfolio" data-en="Explore our work" data-hi="हमारा काम देखें">Explore our work</a></div>
+  <div class="hero-note" data-en="CINEMATIC SHOOT · CREATIVE EDIT · REAL EMOTIONS" data-hi="सिनेमैटिक शूट · क्रिएटिव एडिट · सच्चे एहसास">CINEMATIC SHOOT · CREATIVE EDIT · REAL EMOTIONS</div>
+</div></div></section>
+<div class="wrap"><div class="stats">
+  <div class="stat"><strong>01</strong><span data-en="Personal storytelling" data-hi="खास अंदाज़ में कहानी">Personal storytelling</span></div>
+  <div class="stat"><strong>4K</strong><span data-en="Detail-led visuals" data-hi="शानदार विजुअल क्वालिटी">Detail-led visuals</span></div>
+  <div class="stat"><strong>∞</strong><span data-en="Memories to keep" data-hi="यादें हमेशा के लिए">Memories to keep</span></div>
+</div></div>
+<section id="services"><div class="wrap">
+  <div class="section-head"><div><div class="kicker" data-en="What we create" data-hi="हम क्या बनाते हैं">What we create</div><h2 data-en="OUR SERVICES" data-hi="हमारी सर्विसेज">OUR SERVICES</h2></div><p data-en="From a grand celebration to the smallest detail, every frame is crafted with intention." data-hi="बड़े जश्न से लेकर छोटी-सी डिटेल तक, हर फ्रेम को खास अंदाज़ में तैयार किया जाता है।">From a grand celebration to the smallest detail, every frame is crafted with intention.</p></div>
+  <div class="services">
+    <article class="service"><div class="num">01 / EVENTS</div><h3 data-en="Wedding & Functions" data-hi="शादी और फंक्शन">Wedding & Functions</h3><p data-en="Elegant coverage of the people, rituals and moments that matter." data-hi="आपके खास लोगों, रस्मों और यादगार पलों की खूबसूरत कवरेज।">Elegant coverage of the people, rituals and moments that matter.</p></article>
+    <article class="service"><div class="num">02 / AUTOMOTIVE</div><h3 data-en="Car Delivery Shoot" data-hi="कार डिलीवरी शूट">Car Delivery Shoot</h3><p data-en="Give your new ride the cinematic reveal it deserves." data-hi="आपकी नई कार के लिए शानदार सिनेमैटिक डिलीवरी शूट।">Give your new ride the cinematic reveal it deserves.</p></article>
+    <article class="service"><div class="num">03 / CELEBRATIONS</div><h3 data-en="Birthday & Events" data-hi="बर्थडे और इवेंट्स">Birthday & Events</h3><p data-en="Real smiles, candid moments and energetic highlight films." data-hi="सच्ची मुस्कान, खूबसूरत पल और एनर्जेटिक हाइलाइट फिल्म।">Real smiles, candid moments and energetic highlight films.</p></article>
+    <article class="service"><div class="num">04 / LOVE STORIES</div><h3 data-en="Pre-Wedding" data-hi="प्री-वेडिंग">Pre-Wedding</h3><p data-en="A visual love story with a personal cinematic touch." data-hi="आपकी प्रेम कहानी, एक खास सिनेमैटिक अंदाज़ में।">A visual love story with a personal cinematic touch.</p></article>
+    <article class="service"><div class="num">05 / BRANDS</div><h3 data-en="Business Promotion" data-hi="बिजनेस प्रमोशन">Business Promotion</h3><p data-en="Creative reels and promotional visuals to help your business stand out." data-hi="आपके बिजनेस को अलग पहचान देने वाली क्रिएटिव रील्स और प्रमोशनल वीडियो।">Creative reels and promotional visuals to help your business stand out.</p></article>
+    <article class="service"><div class="num">06 / POST PRODUCTION</div><h3 data-en="Cinematic Editing" data-hi="सिनेमैटिक एडिटिंग">Cinematic Editing</h3><p data-en="Thoughtful cuts, colour grading and sound that complete the story." data-hi="बेहतरीन कट्स, कलर ग्रेडिंग और साउंड के साथ शानदार एडिटिंग।">Thoughtful cuts, colour grading and sound that complete the story.</p></article>
+  </div>
+</div></section>
+<section class="portfolio" id="portfolio"><div class="wrap">
+  <div class="section-head"><div><div class="kicker" data-en="Selected frames" data-hi="चुने हुए खास पल">Selected frames</div><h2 data-en="THE PORTFOLIO" data-hi="हमारा पोर्टफोलियो">THE PORTFOLIO</h2></div><p data-en="A glimpse of the atmosphere, emotion and detail we love to capture. Replace these sample images with your own work before launch." data-hi="हमारे काम की एक झलक। वेबसाइट लाइव करने से पहले इन सैंपल फोटो की जगह अपनी असली फोटो लगाएं।">A glimpse of the atmosphere, emotion and detail we love to capture. Replace these sample images with your own work before launch.</p></div>
+  <div class="gallery">
+    <div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1000&q=85" alt="Wedding couple portrait"><div class="shot-label" data-en="Wedding Stories" data-hi="शादी की यादें">Wedding Stories</div></div>
+    <div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=85" alt="Luxury car"><div class="shot-label" data-en="Automotive" data-hi="कार शूट">Automotive</div></div>
+    <div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=85" alt="Event celebration"><div class="shot-label" data-en="Celebrations" data-hi="जश्न">Celebrations</div></div>
+    <div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=85" alt="Wedding details"><div class="shot-label" data-en="Details" data-hi="खास डिटेल्स">Details</div></div>
+    <div class="shot"><img loading="lazy" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=85" alt="Live event"><div class="shot-label" data-en="Live Events" data-hi="लाइव इवेंट्स">Live Events</div></div>
+  </div>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+  <div class="about-image"><img loading="lazy" src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1000&q=85" alt="Camera and filmmaking equipment"></div>
+  <div class="about-copy"><div class="kicker" data-en="Behind the lens" data-hi="कैमरे के पीछे">Behind the lens</div><h2 data-en="MORE THAN A VIDEO. A FEELING." data-hi="सिर्फ वीडियो नहीं, एक एहसास।">MORE THAN A VIDEO. A FEELING.</h2><p data-en="At SAGAR CINEMATOGRAPHYY, we believe every celebration has a story worth remembering. We combine creative framing, smooth motion and thoughtful editing to turn real moments into films you will love watching again." data-hi="SAGAR CINEMATOGRAPHYY में हमारा मानना है कि हर खुशी की अपनी एक कहानी होती है। क्रिएटिव फ्रेमिंग, स्मूद मूवमेंट और शानदार एडिटिंग से हम आपके असली पलों को ऐसी फिल्मों में बदलते हैं जिन्हें आप बार-बार देखना चाहेंगे।">At SAGAR CINEMATOGRAPHYY, we believe every celebration has a story worth remembering. We combine creative framing, smooth motion and thoughtful editing to turn real moments into films you will love watching again.</p><p data-en="Based around Kadodara and Palsana, Gujarat. Get in touch to discuss your date and vision." data-hi="कडोदरा और पलसाना, गुजरात में उपलब्ध। अपनी तारीख और आइडिया पर बात करने के लिए संपर्क करें।">Based around Kadodara and Palsana, Gujarat. Get in touch to discuss your date and vision.</p><div class="signature">Sagar · Cinematography</div></div>
+</div></section>
+<section class="booking" id="contact"><div class="wrap booking-grid">
+  <div class="booking-copy"><div class="kicker" data-en="Let's create something" data-hi="कुछ खास बनाते हैं">Let's create something</div><h2 data-en="YOUR DATE.<br>OUR CAMERA." data-hi="आपकी तारीख।<br>हमारा कैमरा।">YOUR DATE.<br>OUR CAMERA.</h2><p data-en="Tell us a little about your event. Your enquiry will open directly in WhatsApp so we can discuss the details." data-hi="अपने इवेंट के बारे में थोड़ी जानकारी दें। आपकी बुकिंग की जानकारी सीधे WhatsApp पर खुलेगी।">Tell us a little about your event. Your enquiry will open directly in WhatsApp so we can discuss the details.</p><div class="contactline"><span>CALL / WHATSAPP<br><a href="tel:+919773437499">+91 97734 37499</a></span><span>INSTAGRAM<br><a href="https://instagram.com/sagar_cinematographyy" target="_blank" rel="noopener">@sagar_cinematographyy</a></span><span>EMAIL<br><a href="mailto:officialmandalsagar@gmail.com">officialmandalsagar@gmail.com</a></span></div></div>
+  <form id="bookingForm">
+    <input id="name" name="name" placeholder="Your name / आपका नाम" required>
+    <input id="phone" name="phone" placeholder="Mobile number / मोबाइल नंबर" required>
+    <select id="service" name="service" required><option value="">Select service / सर्विस चुनें</option><option>Car Delivery Shoot</option><option>Wedding & Function</option><option>Birthday & Events</option><option>Pre-Wedding Shoot</option><option>Business Promotion</option><option>Cinematic Editing</option></select>
+    <input id="date" name="date" type="date" aria-label="Event date">
+    <textarea id="message" name="message" placeholder="Tell us about your event / अपने इवेंट के बारे में बताएं"></textarea>
+    <button class="btn" type="submit" data-en="Send enquiry on WhatsApp ↗" data-hi="WhatsApp पर जानकारी भेजें ↗">Send enquiry on WhatsApp ↗</button>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> SAGAR CINEMATOGRAPHYY. ALL RIGHTS RESERVED.</span><span data-en="MADE TO FRAME YOUR MEMORIES." data-hi="आपकी यादों को संजोने के लिए।">MADE TO FRAME YOUR MEMORIES.</span><a class="gold" href="#home">BACK TO TOP ↑</a></div></footer>
+<a class="wa" href="https://wa.me/919773437499" target="_blank" rel="noopener">WhatsApp ↗</a>
+<script>
+  let language = "en";
+  const langBtn = document.getElementById("langBtn");
+  function setLanguage(next){
+    language=next;
+    document.documentElement.lang=next;
+    document.querySelectorAll("[data-en]").forEach(el=>{el.innerHTML=el.dataset[next]});
+    langBtn.textContent=next==="en"?"हिन्दी":"English";
+  }
+  langBtn.addEventListener("click",()=>setLanguage(language==="en"?"hi":"en"));
+  document.getElementById("year").textContent=new Date().getFullYear();
+  document.getElementById("bookingForm").addEventListener("submit",e=>{
+    e.preventDefault();
+    const v=id=>document.getElementById(id).value.trim();
+    const msg=`Hello SAGAR CINEMATOGRAPHYY! I want to enquire about a shoot.%0AName: ${encodeURIComponent(v("name"))}%0AMobile: ${encodeURIComponent(v("phone"))}%0AService: ${encodeURIComponent(v("service"))}%0AEvent date: ${encodeURIComponent(v("date")||"Not decided")}%0ADetails: ${encodeURIComponent(v("message")||"Not provided")}`;
+    window.open(`https://wa.me/919773437499?text=${msg}`,"_blank","noopener");
+  });
+</script>
+</body></html>
